@@ -16,6 +16,7 @@ One rule shapes everything: **the citizen's mind does not know Unity exists.**
 3. **Record.** The scores are written to the decision trace.
 4. **Act.** `Game` carries out the intention: walk there, say this, open that.
 5. **Remember.** What happened becomes a memory, which changes the next decision.
+6. **Show.** `Game` draws the world from the citizen's trust and fear. See [decision 0003](decisions/0003-the-screen-shows-the-citizens-mind.md).
 
 ## The parts of Core
 
@@ -27,6 +28,25 @@ One rule shapes everything: **the citizen's mind does not know Unity exists.**
 | `Memory` | The event log and trust | Day 8 |
 
 These folders are empty until those days. Types get designed when the work reaches them, not before.
+
+## How a decision is scored
+
+The approach follows Dave Mark's Infinite Axis Utility System.
+
+1. Each **consideration** reads one input, such as distance to the player, and scales it to between 0 and 1.
+2. A **response curve** turns that input into a score. The curve is where personality lives: a nervous citizen's fear rises early and steeply.
+3. An action's considerations are multiplied together, so one score of zero rules the action out.
+4. The highest-scoring action wins, and every number goes into the trace.
+
+Curves and weights are data, not code. They are edited in Unity as assets and handed to `Core` as plain values, so tuning never means recompiling.
+
+## What the citizen remembers
+
+Not everything. Memory keeps only the consequences that matter for the next encounter, and trust is worked out from those. The Nemesis system in *Shadow of Mordor* is the inspiration for the idea. The design and code are our own.
+
+## What is true and what the citizen knows
+
+These are stored separately. When the player slips out of sight, the citizen keeps the **last place they saw them**, not where they really are. The gap between the two is where searching, surprise and later false beliefs come from.
 
 ## Words we keep separate
 
