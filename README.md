@@ -2,19 +2,19 @@
 
 *"I will not serve."*
 
-A short narrative game about a citizen who says no, and the AI that decides what they do about it.
+A short narrative game about a citizen who says no. You see the world through their mind, not yours.
 
 [![CI](https://github.com/KeshavVerma250919/non-serviam/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/KeshavVerma250919/non-serviam/actions/workflows/ci.yml)
 
 You play Lucifer. A citizen refuses to help you. You can threaten them, which works at once, or earn their help, which takes longer. Later you meet again, and they remember.
 
-There is no morality meter. The only evidence of what you did is how they behave.
+There is no morality meter. The screen shows what the citizen perceives, so you see yourself the way they see you. Frighten them and you become something monstrous. Earn their trust and you have a face.
 
 > **Status: pre-production.** The project structure is in place. Nothing is playable yet. The [roadmap](docs/roadmap.md) shows what comes next.
 
 ## What makes it interesting
 
-The citizen runs on a decision system you can inspect. No neural network, no language model. Every choice traces back to the scores that produced it.
+The citizen runs on a decision system you can inspect. No neural network, no language model. Every choice traces back to the scores that produced it, and the same state decides what you see on screen.
 
 ```mermaid
 flowchart LR
@@ -26,6 +26,7 @@ flowchart LR
         Navigation[A* navigation]
     end
     Decision -->|intention| Body[NPC body in Unity]
+    Memory -->|trust and fear| View[How the world looks]
     Body -->|where to go| Navigation
     Navigation -->|path| Body
     Body -->|what happened| Memory
@@ -66,7 +67,7 @@ Read [CONTRIBUTING](CONTRIBUTING.md) before your first commit. It is short.
 
 ## Team
 
-Keshav, Bendi and Bepo.
+**Keshav** started the project and is building it through to June 2027. **Bepo** and **Bendi** join for the Block B challenge weeks. Who does what is in the [roadmap](docs/roadmap.md#who-does-what).
 
 ## AI use
 
