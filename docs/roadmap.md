@@ -18,17 +18,19 @@ This is the spine. It works even if nothing else on this page gets finished.
 | Day | Build | You can then |
 | --- | --- | --- |
 | 1 | Room, player movement, collision | Walk around a room |
-| 2 | Interaction, dialogue panel, one choice | Open or close a door with a choice |
+| 2 | Interaction, dialogue panel, one choice | Open or close the gate with a choice |
 | 3 | Grid, BFS, Dijkstra, drawn on screen | Watch a search spread |
 | 4 | A*, and the citizen follows the path | See them walk around obstacles |
 | 5 | *Buffer* | Catch up or rest |
 | 6 | State machine, joined up with perception | Be noticed |
 | 7 | Utility scoring with response curves | Be helped, refused, fled from or obeyed |
-| 8 | Memory, trust, second encounter | Be remembered |
+| 8 | Memory, trust, second encounter | Be remembered, and warned if they trust you |
 | 9 | *Buffer* | Catch up or rest |
 | 10 | Write-up, build, submission | Hand it in |
 
 If both buffers get used, day 8 goes before the write-up does.
+
+**One experiment on day 6:** [you only exist while they can see you](design.md#the-experiment-you-only-exist-while-they-can-see-you). It uses plain squares and Bepo's last known position. If day 6 runs late, it moves to the day 9 buffer or gets dropped. Nothing else depends on it.
 
 ## Who does what
 
