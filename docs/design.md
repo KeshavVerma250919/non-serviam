@@ -18,7 +18,7 @@ You are never told you did something wrong. You watch what you become in someone
 
 ## The dilemma
 
-Lucifer needs something only the citizen can give. The citizen refuses.
+Lucifer needs a gate opened, and only the citizen can open it. The citizen refuses.
 
 | | Threaten | Earn it |
 | --- | --- | --- |
@@ -26,6 +26,48 @@ Lucifer needs something only the citizen can give. The citizen refuses.
 | **Later** | The citizen obeys but stops acting on their own | The citizen acts freely, which includes disagreeing |
 
 Neither path is the correct one. Threatening gets you obedience. Earning gets you a person.
+
+## What you actually do
+
+> **Proposed by Keshav.** Bepo and Bendi still have to agree.
+
+There is a gate, and only the citizen can open it. You need to get through, and they do not want to let you. That is the whole goal.
+
+The loop I have in mind is short:
+
+1. **Act.** Move closer, back off, help or threaten.
+2. **Watch.** The citizen reacts and the screen changes with them, showing you what they now think of you.
+3. **Adjust.** Change your approach until they help, obey, refuse or run.
+
+I want walking to be part of the conversation. Rushing at them or cornering them feels like a threat, while giving them space slowly builds trust, making the way you move matter as much as what you say.
+
+**The payoff comes in the second encounter.** There is a danger ahead that you never ask about. A citizen who trusts you warns you. A citizen who fears you follows the order and says nothing, leaving you to find out what threatening them cost you.
+
+For the challenge weeks that means four actions, one gate and one warning.
+
+### Who builds which part of it
+
+- **Bepo** decides what the citizen sees.
+- **Bendi** decides how fear changes what they see.
+- **I** decide what they do about it.
+
+## The experiment: you only exist while they can see you
+
+If the screen is the citizen's mind, then what happens to you when they look away? My answer is that you disappear. A ghost stays behind, showing where they *think* you are, while the real you moves unseen.
+
+| | You gain | You lose |
+| --- | --- | --- |
+| **Hidden** | Nobody reacts to you | You cannot see yourself |
+| **Seen** | Full control | You face what they think you are |
+
+It joins our three parts into one mechanic: the ghost stands at Bepo's last known position, Bendi's fear can later push it to the wrong place, and my decision system reacts to the ghost instead of to you.
+
+**How we test it (day 6).** Plain squares, one room, one citizen with a vision cone. Three people from outside the team play for two minutes each, with no explanation.
+
+- **Keep it** if at least two of the three work out that they are seeing what the citizen sees.
+- **Drop it** if they do not, or if they are only frustrated. The changing looks and colour stay either way.
+
+I have not checked properly whether another game already does this, so we do not call it unique until we have.
 
 ## The citizen's motives
 
@@ -36,6 +78,8 @@ Safety, duty, curiosity and independence. They compete, and the strongest one in
 - Three looks for Lucifer: feared, neutral, trusted
 - One colour shift between them
 - Both driven by the citizen's trust and fear, never set by hand
+- Four actions, one gate, one warning
+- The ghost, only if it passes its test
 
 ## Later
 
@@ -46,6 +90,7 @@ Safety, duty, curiosity and independence. They compete, and the strongest one in
 
 ## Still open
 
-- What does Lucifer need, and why can only this citizen give it?
-- What does "earning it" look like as something you do, not something you pick from a menu?
+- What is behind the gate, and why can only this citizen open it?
+- What is the danger in the second encounter?
+- What does "help" look like as something you do, not something you pick from a menu?
 - Where does the second encounter happen, and what has changed about the place?
