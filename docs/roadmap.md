@@ -22,31 +22,41 @@ This is the spine. It works even if nothing else on this page gets finished.
 | 3 | Grid, BFS, Dijkstra, drawn on screen | Watch a search spread |
 | 4 | A*, and the citizen follows the path | See them walk around obstacles |
 | 5 | *Buffer* | Catch up or rest |
-| 6 | State machine, joined up with perception | Be noticed |
+| 6 | State machine, joined up with perception, and a countdown to dawn | Be noticed, and run out of time |
 | 7 | Utility scoring with response curves | Be helped, refused, fled from or obeyed |
-| 8 | Memory, trust, second encounter | Be remembered, and warned if they trust you |
+| 8 | Memory, trust, second encounter | Be remembered. Warned if they trust you, left blind if they fear you |
 | 9 | *Buffer* | Catch up or rest |
 | 10 | Write-up, build, submission | Hand it in |
 
 If both buffers get used, day 8 goes before the write-up does.
 
-**One experiment on day 6:** [you only exist while they can see you](design.md#the-experiment-you-only-exist-while-they-can-see-you). It uses plain squares and Bepo's last known position. If day 6 runs late, it moves to the day 9 buffer or gets dropped. Nothing else depends on it.
+**Extras only go on day 9,** and only if the buffer is free: first [fear against curiosity](design.md#first-extras-if-there-is-time), then sneaking, then the ghost. Nothing else depends on them.
 
 ## Who does what
 
-> **Proposed.** Bepo and Bendi still have to confirm their parts, and the mentor has to confirm how three people fit an Own Challenge.
+> We agreed the split between the three parts in January 2027. The days are a proposal, and the mentor still has to confirm how three people fit an Own Challenge.
 
-| Days | Keshav: the spine | Bepo: what the citizen knows | Bendi: what fear does |
-| --- | --- | --- | --- |
-| 1 | Room and movement. *Together: agree what data passes between the three parts* | Unity basics, an empty test scene | Pick **one** effect of fear on attention, with a source |
-| 2 | Interaction and the choice | Distance and vision cone | One page: what goes in, what comes out |
-| 3–4 | Search, then A* | Line of sight, last known position | A fear value from 0 to 1, and its curve |
-| 5 | *Buffer* | *Buffer* | *Buffer* |
-| 6 | State machine | Plug perception into the citizen | Fear changes how much they notice |
-| 7 | Utility scoring and the trace | *Extra:* hearing | Three looks for Lucifer and the colour shift |
-| 8 | Memory, trust, second encounter | Playtest and fix | Screenshot test |
-| 9 | *Buffer* | *Buffer* | *Buffer* |
-| 10 | Everyone writes up their own part | | |
+**Bepo finishes before day 1,** so nobody waits for him:
+
+- Vision cone, line of sight, last known position, and how sure the citizen is of it as time passes
+- Approach speed, and whether the player blocks the way out
+- The Core side with tests, run with `dotnet test`, and the Unity side that feeds it
+- A short note on how to use it, so that Keshav and Bendi can fix small things themselves
+
+| Days | Keshav: the spine | Bendi: what fear does |
+| --- | --- | --- |
+| Before | First open in Unity. *Together: agree the values that pass between the parts* | One page on the effect of fear, with the source |
+| 1 | Room and movement | A fear value from 0 to 1 |
+| 2 | Interaction, the gate and the choice | How fear builds and fades, as curves |
+| 3–4 | Search, then A*. Connect the real grid to Bepo's "way out" check | Fear narrows what the citizen notices |
+| 5 | *Buffer* | *Buffer* |
+| 6 | State machine, Bepo's perception plugged in, countdown to dawn | Edges of the screen go dark with fear |
+| 7 | Utility scoring and the trace. *Together: the dawn test* | Three looks for Lucifer and the colour shift |
+| 8 | Memory, trust, second encounter | The hidden danger, and the screenshot test |
+| 9 | *Buffer* | *Buffer* |
+| 10 | Write-up | Write-up |
+
+Bepo writes up his own part when he finishes it.
 
 ### If a part is not ready
 
@@ -56,6 +66,8 @@ Nobody waits for anybody. Each part has a stand-in from day 1.
 | --- | --- |
 | Perception | A plain distance check |
 | Fear | The opposite of trust |
+| The grid, for the "way out" check | A small map written by hand in the test |
+| Dark edges | The citizen's cone drawn narrower |
 | Looks and colour | A coloured outline around Lucifer |
 
 ## After the challenge
