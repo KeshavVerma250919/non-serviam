@@ -23,11 +23,38 @@ One rule shapes everything: **the citizen's mind does not know Unity exists.**
 | Folder | Holds | Built on |
 | --- | --- | --- |
 | `Navigation` | The grid, BFS, Dijkstra and A* | Days 3 and 4 |
-| `Perception` | What the citizen knows about right now | Day 6 |
+| `Perception` | What the citizen knows about right now, and how sure they are | Before day 1 |
+| `Fear` | How threatening the facts feel, and how much attention is left | Days 1 to 4 |
 | `Decision` | State machine, then utility scoring, and the trace | Days 6 and 7 |
 | `Memory` | The event log and trust | Day 8 |
 
 These folders are empty until those days. Types get designed when the work reaches them, not before.
+
+## What passes between the three parts
+
+Facts first, then feeling, then action. Each part only reads the one before it.
+
+| From | Value | Meaning |
+| --- | --- | --- |
+| **Perception** (Bepo) | Can see the player | Yes or no, right now |
+| | Distance | In world units |
+| | Approach speed | Above zero means coming closer |
+| | Way out blocked | 0 is free, 1 is cornered |
+| | Last known position | Where they last saw the player |
+| | Confidence | 1 when just seen, fading towards 0 |
+| **Fear** (Bendi) | Fear | 0 is calm, 1 is terrified |
+| | Attention | 1 sees the whole room, 0 sees only the player |
+| **Decision and memory** (Keshav) | Trust | Lasts between encounters |
+| | Chosen action | Help, refuse, flee or obey |
+| | Time until dawn | In seconds |
+
+Three rules keep this simple:
+
+- **Facts carry no opinion.** Perception says how fast the player is coming, never that it is scary.
+- **No circles.** Fear narrows attention, and attention changes what perception notices. So the attention from this update is used in the **next** one.
+- **Perception does not wait for the grid.** It only asks "can you walk here?" about one cell. Until day 3, a small map in the test answers.
+
+Fear fades and trust stays. When the second encounter starts, the starting fear comes from trust.
 
 ## How a decision is scored
 
